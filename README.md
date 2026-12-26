@@ -1,23 +1,40 @@
-### `whoami`
-Offensive security learner focused on Active Directory, penetration testing, and custom C# (.NET) & Python assessment tooling.
+### Hi, I'm Alpesh Prajapati 👋
+
+Entry-level penetration tester focused on Active Directory security, network attacks, and offensive tooling in Python.
 
 ---
 
-### Certifications
-![HTB CJCA](https://img.shields.io/badge/Hack%20The%20Box-CJCA-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
+### 🎓 Certifications
 ![Altered Security ACPT](https://img.shields.io/badge/Altered%20Security-ACPT-E11D48?style=for-the-badge)
+![HTB CJCA](https://img.shields.io/badge/Hack%20The%20Box-CJCA-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
 ![HTB CPTS In Progress](https://img.shields.io/badge/Hack%20The%20Box-CPTS%20(In%20Progress)-F59E0B?style=for-the-badge&logo=hackthebox&logoColor=black)
 
 ---
 
-### Programming & Tooling Stack
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+### 🛠️ Tools & Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-black?style=for-the-badge&logo=nmap&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
 
 ---
 
-### Focus Areas
-- **Active Directory & Network Security:** Enumeration, misconfiguration auditing, and privilege escalation paths
-- **Offensive Tooling & Automation:** Custom C# (.NET) utilities and Python scripts for penetration testing workflows
-- **Disclaimer:** All repositories on this profile are created strictly for authorized security testing, lab research, and educational purposes.
+### 📌 Pinned Projects
+- **[AD Security Audit Tool](https://github.com/alpeshrprajapati16/ad-audit-tool)** — Read-only Python tool that queries a lab Active Directory domain and flags misconfigurations (Kerberoastable accounts, AS-REP roastable users, weak password policy, exposed credentials in descriptions) with severity ratings.
+- **[Sample Penetration Test Report](https://github.com/alpeshrprajapati16/pentest-report-sample)** — Client-style report against a retired Hack The Box machine, with methodology, findings, risk ratings and remediation.
+
+---
+
+### 🔎 Focus Areas
+- Active Directory enumeration, misconfiguration auditing, and attack paths
+- Offensive tooling and automation in Python
+- Penetration test reporting and risk communication
+
+---
+
+### 📫 Reach me
+[LinkedIn](https://linkedin.com/in/alpesh-prajapati-724b22325)
+
+---
+
+> ⚠️ All work here is done in isolated lab environments or against systems I'm authorized to test. Nothing here targets production systems or real organizations.
